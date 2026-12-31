@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NOMINAL,NOMINAL,PASS,SAMPLE-0001: 42 <= 60 (status=open)
+T02,Missing or empty input,FAULT,FAULT,PASS,Synthetic blank value rejected as FAULT
+T03,Constraint violation,FAULT,FAULT,PASS,Synthetic negative value -5 rejected as FAULT
+T04,Out-of-range high value,ALERT,ALERT,PASS,SAMPLE-0021: 92 > 52 (status=open)
+T05,Non-finite sample,FAULT,FAULT,PASS,Synthetic NaN rejected as FAULT
